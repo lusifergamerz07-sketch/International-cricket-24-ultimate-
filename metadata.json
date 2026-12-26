@@ -1,0 +1,6 @@
+{
+  "name": "International Cricket 24: Ultimate Edition",
+  "description": "Next-gen 3D cricket game featuring realistic stadium graphics, TV broadcast scorecard, 360-degree shot joystick with loft/drive/push options, DRS Hawk-Eye & UltraEdge review, multi-language commentary, Test cricket, practice nets, Career Mode, IPL & PSL auctions, player customizer, and live WebSocket online multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
